@@ -1,0 +1,4 @@
+object,category,amount,data
+jet,airplane,200000.0,"[20, 5, 2016]"
+mac,food,15.0,"[12, 5, 2026]"
+paint,art,10000000.0,"[4, 7, 2002]"
